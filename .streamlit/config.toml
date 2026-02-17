@@ -1,0 +1,10 @@
+[server]
+# 최대 업로드 용량을 1GB로 설정 (300장 이상의 고해상도 이미지 처리용)
+maxUploadSize = 1024
+
+[theme]
+primaryColor = "#FF6B6B"
+backgroundColor = "#1E1E2E"
+secondaryBackgroundColor = "#2D2D44"
+textColor = "#FFFFFF"
+font = "sans serif"
